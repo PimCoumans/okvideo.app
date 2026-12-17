@@ -423,7 +423,7 @@ section p {
 
 .ui .timeline .clip.recording,
 .ui .timeline .shadow {
-  transition: width 0.1s ease-out;
+  /* transition: width 0.1s ease-out; */
 }
 
 .ui .timeline .clip #duration {
@@ -612,7 +612,7 @@ section span.notrim {
   font-size: 1em;
   text-shadow: rgba(0 0 0 / 0.25) 0 0.2em 0.2em;
   font-weight: 500;
-  transition: opacity 0.14s ease-out;
+  /* transition: opacity 0.14s ease-out; */
 }
 
 .ui .export .bar {
@@ -620,7 +620,7 @@ section span.notrim {
   height: 0.5em;
   background: #d9d9d968;
   border-radius: 0.25em;
-  transition: opacity 0.14s ease-out;
+  /* transition: opacity 0.14s ease-out; */
 }
 
 .ui .export .bar .progress {
@@ -630,7 +630,7 @@ section span.notrim {
   min-width: 0.5em;
   background-color: var(--red-secondary);
   border-radius: inherit;
-  transition: width 0.12s ease-out;
+  /* transition: width 0.12s ease-out; */
 }
 
 .ui .export .bar .progress.done {
@@ -680,7 +680,7 @@ section span.notrim {
   background: linear-gradient(0deg, #000 0%, #0000 14%, #0000 86%, #000 100%),
     no-repeat center/50% url('../img/features/okvideo-projects.jpeg'), black;
   background-position-y: 0%;
-  transition: background-position-y 0.12s ease-out;
+  /* transition: background-position-y 0.12s ease-out; */
 }
 
 .ui .projects {
@@ -707,7 +707,7 @@ section span.notrim {
   width: 1em;
   position: absolute;
   top: -0.24em;
-  transition: transform 0.12s ease-out;
+  /* transition: transform 0.12s ease-out; */
 }
 
 .ui .clouds .cloud:nth-child(-n + 2) {
