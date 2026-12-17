@@ -190,8 +190,8 @@ function updateScrollHandler() {
   updatePrivacy();
 }
 
-document.addEventListener('scroll', updateScrollHandler);
-document.addEventListener('resize', updateScrollHandler);
+document.addEventListener('scroll', updateScrollHandler, { passive: true });
+document.addEventListener('resize', updateScrollHandler, { passive: true });
 updateScrollHandler();
 
 // Testimonials
